@@ -1,0 +1,56 @@
+1. Premissa
+	O jogo ‘Bookey’ é inspirado no livro Fahrenheit 451, um romance distópico de ficção científica escrito por Ray Bradbury e publicado em 1953. “O romance conta sobre uma realidade distópica em que o trabalho dos bombeiros é basicamente queimar livros, isso porque foi instaurada uma cultura de combate ao pensamento crítico e autônomo dos indivíduos. Essa é uma obra que carrega forte crítica social ao que se refere ao autoritarismo e à repulsa ao conhecimento, intensamente presentes durante o nazismo e que contextualizaram a década de 50 no pós-guerra.”1. O trabalho também faz referência a diversos contos literários, com o intuito de promover a educação e a sede por leitura. 
+2. Motivação do jogador 
+	O jogador será motivado pelo instinto aventureiro e pela sede de conhecimento. Cláusula fundamental dos gêneros de aventura e educação. A narrativa e o objetivo do jogo devem trazer a tona a importância do conhecimento e inspirar novos leitores através daquilo que está super em alta no mundo atual, os jogos. 
+3. Público-alvo 
+	O projeto será direcionado, principalmente, ao público infanto-juvenil, no intuito de incentivar novos leitores. Mas deverá ser abrangente e convidativo às demais  faixas etárias  que se interessam por leitura e clássicos literários. 
+4. Gênero 
+	O trabalho final seguirá as principais características do gênero aventureiro educacional e de estratégia. Além de ser uma adaptação dos populares jogos de consoles dos anos 1980 e 1990, sendo um jogo de plataforma, envolvendo movimentação rápida de jogadores, saltos,  desvio de obstáculos e inimigos e a coleta dos itens (livros que serão queimados).
+5. Classificação Etária 
+ 	“A ESRB (Entertainment Software Rating Board) é uma ONG, autorregulada, que classifica jogos por conteúdo e idade. As classificações da ESRB fornecem informação concisa e imparcial sobre o conteúdo em duas partes: uma categoria de classificação que sugere a idade apropriada e conteúdo descritores que indicam elementos de interesse ou preocupação em particular.”
+        Aspirando educar todos aqueles que criarem interesse pela narrativa, incluindo crianças, jovens e adultos, a classificação etária do jogo  deverá ser livre, seguindo os protocolos da ESBR. Para isso, será evitado quaisquer modos de violência, ou seja, os personagens não entrarão em conflito direto, por se tratar de um jogo educacional. Mas ao mesmo tempo, deverá ter uma narrativa instigante para chamar a atenção dos demais públicos.
+6. Plataforma de Destino 
+	Inicialmente, o jogo foi pensado para rodar em desktop, com alta probabilidade de migrar para demais plataformas visando abranger todo o público-alvo. 
+7. Objetivos 
+	Objetivando entreter e educar os jogadores, o ‘Bookey’ visa fornecer uma experiência nostálgica ao relembrar clássicos literários. Isso dará ao se aventurar nas cidades e contos em busca dos itens perdidos, necessário para destronar o rei, que apenas traz malefícios à história. Além disso, como o próprio nome demonstra, o jogo objetiva “Bookey” a conscientização acerca da importância da busca por informação e conhecimento, representada pelos livros, como a chave para começarmos a mudar a nossa realidade. 
+8. Modo de jogar
+	O modo de interação com o jogador será via teclado de desktop. Possibilitando apenas um jogador por vez, ou seja, será mono-jogador.  
+	As ações do jogo se darão com uma configuração simples, usando as teclas direcionais para a movimentação:
+        * Direita : para frente;
+* Esquerda: para trás;
+* Cima: para pular;
+* Baixo: para agachar;
+* E a tecla de ‘Espaço’: para demais ações.
+9. Características de arte 
+	Todo o design do projeto será baseado em jogos de plataforma dos anos 1990, adaptado às exigências dos jogadores atuais. No intuito de trazer uma sensação nostálgica para quem acompanhou o ápice do lançamento dos jogos, a fim de aguçar a vontade de jogar em todas as faixas etárias. 
+	Para estimular nos jogadores os sentimentos e sensações propostos, o jogo contará com arte no estilo de pixel-art, bem trabalhada com variações de luz, paralaxe e intensificados pelos efeitos sonoros. 
+10. Características de áudio 
+	Para intensificar e avivar as intenções do jogo, tal, contará com trilhas sonoras que variam de acordo com as fases e o clímax em cada fase. Podemos citar, como exemplo, a variação sonora ao se aproximar do objetivo, ao enfrentar demais vilões e a variação acústica de acordo com as fases.  
+	Algumas das trilhas sonoras serão feitas utilizando o Song Maker, ferramenta de criação de músicas pelo navegador disponibilizada pelo Google.
+11. Detalhes da produção
+	A produção do trabalho será feita pela plataforma ‘Godot’, como recomendado pelo instrutor.
+	O acompanhamento do trabalho e o alinhamento de ideias acontecerá através de reuniões semanais, onde serão definidas metas semanais, relatados todos e quaisquer problemas ou desavenças em relação ao jogo. Tais metas, denominadas "sprints", serão listadas no repositório do github, onde todos os integrantes do grupo terão acesso. 
+	É imprescindível o trabalho em grupo para que o projeto tenha um bom andamento.
+12. Sinopse da história 
+	Nosso protagonista acabou de completar dezoito anos e vive com a mãe no Reino de Anastores. Sua mãe é professora de literatura, por isso, o protagonista cresceu em meio a livros e aprendeu sobre a importância deles na formação de uma pessoa. Entretanto, desde que Mufus assumiu o trono, após a morte de seu irmão, Rei Carlos, nunca mais conseguiram deitar a cabeça no travesseiro e dormirem tranquilos.
+	Uma série de medidas rigorosas mudou o cotidiano dos moradores do Reino de Anastores. Proibições e regras permeiam suas vidas e regem cada passo a ser dado. A nova medida do Rei Mufus, porém, pode afetar de vez as vidas do personagem principal e sua mãe: todos os livros do reino devem ser recolhidos e queimados. 
+	Buscando defender o que acredita e lutar pelo direito de todos os indivíduos poderem desenvolver seu pensamento crítico, o protagonista parte em uma jornada objetivando salvar os livros de serem queimados e impedir que o Rei Mufus continue atuando de forma autoritária. 
+13. Descrição de cada personagem, incluindo habilidades e itens
+	O jogo ‘Bookey’  contará com três classes de personagens. 
+	Herói: Personagem principal. Aquele que será manuseado pelo jogador. Não terá habilidades especiais, apenas de movimentação, andar, pular, se abaixar e interagir com o jogo. Recolherá os itens importantes ao longo de sua trajetória. 
+	Vigias: Estarão em todas as fases, procurando pelo personagem principal. O design varia de acordo com as fases, dependendo da história em que o herói esteja. 
+14. Descrição do mundo do jogo
+	O mundo do protagonista é uma realidade distópica que causará epifanias no personagem, engatilhadas pela descoberta dos itens. A interação entre o “mundo real” e o mundo imaginário, no qual o personagem entra no livro, é o que delimita as fases. 
+	Como explicado no enredo do jogo, o personagem principal desbrava a cidade procurando os livros, e quando os encontra, ele viaja para dentro do livro e recolhe itens, para ajudá-lo a destronar o rei. Em todas as fases o personagem enfrentará desafios como se esquivar e esconder do vigia. Conforme vá passando de fases, a inteligência  dos vigias e a dificuldade das fases aumenta de nível, cada uma, com um toque especial da história que retrata. 
+	A ideia é que sejam no mínimo três livros encontrados (como a clássica história do Rei Arthur, no qual o protagonista buscará a espada Excalibur,) intercalando com 4 ou 5 aventuras na cidade. Passando por bibliotecas abandonadas, esconderijos secretos e muitos outros.
+15. Armazenamento 
+	Todos os recursos necessários para o funcionamento do jogo, desde ações, personagens, mapas, sons e tudo mais, serão armazenados localmente na memória dos computadores de cada jogador. Visando que, há necessidade de um  relacionamento com a internet, sendo 100% individual. 
+16. Conclusão
+	Nesse documento foi abordado a elaboração de um jogo, no qual foi dado informações de como será produzido, seus designs, suas características de áudio, e o principal, sua história. Como tema central foi apresentado um personagem no qual terá que coletar os livros para conseguir armas e no final vencer o Rei Rufus. Mostrando que é através da busca por informação e conhecimento que damos um passo no caminho para mudarmos nossa realidade, o Bookey objetiva também a conscientização dos seus jogadores. Com isso chegamos ao trabalho final, na criação do jogo. Nesse documento foi especificado cada detalhe de como pensamos no projeto final. 
+Referências
+
+1 AIDAR, Laura. Fahrenheit 451: resumo e explicação do livro. Cultura Genial. Disponível em: https://www.culturagenial.com/fahrenheit-451/. Acesso em 06 de outubro de 2022.
+
+2 Visão Geral da Organização da Classificação de Software. Nintendo. Disponível em: https://pt-americas-support.nintendo.com/app/answers/detail/a_id/23909/~/vis%E3%A3o-geral-da-organiza%E3%A7%E3%A3o-da-classifica%E3%A7%E3%A3o-de-software#:~:text=As%20classifica%C3%A7%C3%B5es%20da%20ESRB%20fornecem,interesse%20ou%20preocupa%C3%A7%C3%A3o%20em%20particular. Acesso em 05 de outubro de 2022.
+
+https://musiclab.chromeexperiments.com/Song-Maker
