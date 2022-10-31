@@ -1,11 +1,13 @@
 # TuTorial Godot - Jogo de Plataforma 2D
 ## 1. [Apresentação](https://www.youtube.com/watch?v=96qGMPIrW0I&list=PL-oJEh-N3A3Qis2H0Mi-_jaq1c5oFd2Ty&index=1)
 ## 2. [Setup e Criação do Player](https://www.youtube.com/watch?v=jbnMLBDK-08&list=PL-oJEh-N3A3Qis2H0Mi-_jaq1c5oFd2Ty&index=2)
-      Neste vídeo foi criado o projeto, configurado a janela, configurado as texturas para exportação, criado o personagem principal e as colisões iniciais.
+      Neste vídeo foi criado o projeto, configurado a janela, configurado as texturas para exportação, criado o personagem principal e exemplos de colisões iniciais.
       Todas as instruções foram seguidas a risca no projeto TPF: Bookey - Game. Salvo as alterações especificadas na pagina de 'Padronização". 
       Link para o [código](https://github.com/TEI-TrabalhoFinal/Progressive/blob/fbf001c4d75c1b5d2c44efa96d563e90aff484e0/TG_02.gd)
 
 ## 3. [Tilemap e Colisões](https://www.youtube.com/watch?v=VlCXOMzicSg&list=PL-oJEh-N3A3Qis2H0Mi-_jaq1c5oFd2Ty&index=3)
+       Aqui, aprofundamos no assunto "colisão" ao mesmo tempo em que começamos a construir o cenário, mais especificamente, o "piso".
+       Não há código.
 ## 4. [Script e Animações do Player](https://www.youtube.com/watch?v=svUp2KmekTw&list=PL-oJEh-N3A3Qis2H0Mi-_jaq1c5oFd2Ty&index=4)
 ## 5. [Camera 2D e Limites](https://www.youtube.com/watch?v=bMIC7uQEjgI&list=PL-oJEh-N3A3Qis2H0Mi-_jaq1c5oFd2Ty&index=5)
 ## 6. [Parallax Background (+Shader)](https://www.youtube.com/watch?v=1zUD1p8KVrQ&list=PL-oJEh-N3A3Qis2H0Mi-_jaq1c5oFd2Ty&index=6)
