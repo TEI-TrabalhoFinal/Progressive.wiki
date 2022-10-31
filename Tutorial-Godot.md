@@ -1,26 +1,9 @@
 # TuTorial Godot - Jogo de Plataforma 2D
 ## 1. [Apresentação](https://www.youtube.com/watch?v=96qGMPIrW0I&list=PL-oJEh-N3A3Qis2H0Mi-_jaq1c5oFd2Ty&index=1)
 ## 2. [Setup e Criação do Player](https://www.youtube.com/watch?v=jbnMLBDK-08&list=PL-oJEh-N3A3Qis2H0Mi-_jaq1c5oFd2Ty&index=2)
-      `// ANDAR, PULAR E GRAVIDADE:
-       extends KinematicBody2D
-
-       var velocity = Vector2.ZERO #eixo x e y;
-       var move_speed = 480 #velocidade;
-       var gravity = 1200 #peso;
-       var jump_force = -360 #pulo;
-
-        func _physics_process(delta: float) -> void: #função nativa
-	     velocity.y += gravity * delta #controla a gravidade
-
-	     var move_direction = int(Input.is_action_pressed("move_right")) - int(Input.is_action_pressed("move_left")) #capitura os movimentos do jogador
-	
-	     if Input.is_action_pressed("jump"):
-		  velocity.y = jump_force #ação de pular
-
-	     velocity.x = move_speed * move_direction #ação de andar
-	
-	    move_and_slide(velocity)`
-
+      Neste vídeo foi criado o projeto, configurado a janela, configurado as texturas para exportação, criado o personagem principal e as colisões iniciais.
+      Todas as instruções foram seguidas a risca no projeto TPF: Bookey - Game. Salvo as alterações especificadas na pagina de 'Padronização". 
+      Link para o [código](https://github.com/TEI-TrabalhoFinal/Progressive/blob/fbf001c4d75c1b5d2c44efa96d563e90aff484e0/TG_02.gd)
 
 ## 3. [Tilemap e Colisões](https://www.youtube.com/watch?v=VlCXOMzicSg&list=PL-oJEh-N3A3Qis2H0Mi-_jaq1c5oFd2Ty&index=3)
 ## 4. [Script e Animações do Player](https://www.youtube.com/watch?v=svUp2KmekTw&list=PL-oJEh-N3A3Qis2H0Mi-_jaq1c5oFd2Ty&index=4)
