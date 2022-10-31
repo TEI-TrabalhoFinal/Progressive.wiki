@@ -1,8 +1,11 @@
 # Padronização
 
-Name pasta: TPF; <br>
-Name project: Bookey_Game;
+## Nome
+Pasta: TPF; <br>
+Project: Bookey_Game;
+KinematicBody2D (1): Player;
 
+## Janela
 * Project> Dispaly > Window > Width :: 320
 * Project> Dispaly > Window > Height :: 192
 * Project> Dispaly > Window > Mode :: 2D
