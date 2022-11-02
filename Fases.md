@@ -1,12 +1,31 @@
-## Cidade 4: Lixão
-## Cidade 1 : Rua 
-   ### Dificuldades : Guardas Simples
-## Livro 1: 
-## Cidade 2 : Esgoto
-   ### Dificuldades : Guardas que Perseguem
-## Livro 2: 
-## Cidade 3: Biblioteca 
-   ### Dificuldades : Tempo
-   A biblioteca estará em chamas e o jogador deve salvar o livro o mais rápido possível.
-## Livro 3: Rei Arthur 
-   O personagem deve fugir dos guardas e recuperar a espada Excalibur. 
+# Levels
+
+## 1. Cidade : Rua - Lixão
+**Background :** [EartWormJim](https://vgmaps.com/Atlas/SuperNES/EarthwormJim-NewJunkCity.png) <br>
+**Dificuldades :** Basic Enemies <br>
+**Itens :** <br>
+
+## 2. Livro : Harry Potter 
+**Background :** <br>
+**Dificuldades :** <br>
+**Itens :** <br>
+
+## 3. Cidade : Esgoto
+**Background :** <br>
+**Dificuldades :** <br>
+**Itens :** <br>
+
+## 4. Livro : Senhor dos Anéis
+**Background :** <br>
+**Dificuldades :** <br>
+**Itens :** <br>
+
+## 5. Cidade: Biblioteca 
+**Background :** <br>
+**Dificuldades :** <br>
+**Itens :** <br>
+
+## 6. Livro: Rei Arthur 
+**Background :** <br>
+**Dificuldades :** <br>
+**Itens :** <br>
