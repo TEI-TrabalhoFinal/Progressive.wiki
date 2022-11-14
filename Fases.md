@@ -10,7 +10,7 @@
 **Dificuldades :** <br>
 **Itens :** <br>
 
-## 3. Cidade : Rua - Lixão
+## 3. Cidade :Lixão
 **Background :** [EartWormJim](https://vgmaps.com/Atlas/SuperNES/EarthwormJim-NewJunkCity.png) <br>
 **Dificuldades :** Basic Enemies <br>
 **Itens :** <br>
