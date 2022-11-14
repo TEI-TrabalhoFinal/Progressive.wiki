@@ -2,7 +2,7 @@
 
 ## 1. Cidade : Cidade destruida
 **Background :** [Castlevania X](https://vgmaps.com/Atlas/SuperNES/Castlevania-DraculaX-Stage1.png) <br>
-**Dificuldades :** <br>
+**Dificuldades :** basic enemies <br>
 **Itens :** <br>
 
 ## 2. Livro : Senhor dos Anéis
