@@ -1,21 +1,21 @@
 # Levels
 
-## 1. Cidade : Rua - Lixão
+## 1. Cidade : Cidade destruida
+**Background :** <br>
+**Dificuldades :** <br>
+**Itens :** <br>
+
+## 2. Livro : Senhor dos Anéis
+**Background :** <br>
+**Dificuldades :** <br>
+**Itens :** <br>
+
+## 3. Cidade : Rua - Lixão
 **Background :** [EartWormJim](https://vgmaps.com/Atlas/SuperNES/EarthwormJim-NewJunkCity.png) <br>
 **Dificuldades :** Basic Enemies <br>
 **Itens :** <br>
 
-## 2. Livro : Harry Potter 
-**Background :** <br>
-**Dificuldades :** <br>
-**Itens :** <br>
-
-## 3. Cidade : Esgoto
-**Background :** <br>
-**Dificuldades :** <br>
-**Itens :** <br>
-
-## 4. Livro : Senhor dos Anéis
+## 4. Livro : Harry Potter 
 **Background :** <br>
 **Dificuldades :** <br>
 **Itens :** <br>
