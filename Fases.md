@@ -1,7 +1,7 @@
 # Levels
 
 ## 1. Cidade : Cidade destruida
-**Background :** <br>
+**Background :** [Castlevania X](https://vgmaps.com/Atlas/SuperNES/Castlevania-DraculaX-Stage1.png) <br>
 **Dificuldades :** <br>
 **Itens :** <br>
 
