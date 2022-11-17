@@ -8,8 +8,12 @@ author : @EvelynLaura (evelynlauraasc@gmail.com), <br/>
 author : @LaylaDias (laylaferreira7@icloud.com) <br/>
 
 ## Padronização
-### Comandos
-direita, esquerda, jump (cima), agaixar (baixo)
+### Input Map
+* left : esquerda
+* right : direita
+* jump : up
+* lower : down
+* action : space
 
 ### Personagem principal
 **Velocity: **
