@@ -9,11 +9,15 @@ author : @LaylaDias (laylaferreira7@icloud.com) <br/>
 
 ## Padronização
 ### Input Map
-* left : esquerda
-* right : direita
+* move_left : esquerda
+* move_right : direita
 * jump : up
 * lower : down
 * action : space
 
 ### Personagem principal
-**Velocity: **
+** Script **
+* velocity = Vector2.ZERO #eixo x e y;
+* move_speed = 480 #velocidade;
+* gravity = 1200 #peso;
+* jump_force = -360
