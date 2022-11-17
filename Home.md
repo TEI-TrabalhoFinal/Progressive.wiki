@@ -6,3 +6,10 @@
 author : @AgathaThalita (agathathalita2004@gmail.com), <br/>
 author : @EvelynLaura (evelynlauraasc@gmail.com), <br/>
 author : @LaylaDias (laylaferreira7@icloud.com) <br/>
+
+## Padronização
+### Comandos
+direita, esquerda, jump (cima), agaixar (baixo)
+
+### Personagem principal
+**Velocity: **
