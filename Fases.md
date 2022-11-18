@@ -6,9 +6,9 @@
 **Dificuldades :** []()<br>
 **Itens :** []()<br>
 
-## 2. Livro : Senhor dos Anéis
+## 2. Livro: Rei Arthur 
 **Background : ** []()<br>
-**Enemies : ** [ogro, go0blin, orc]()<br>
+**Enemies : ** [planta, cavaleiro]()<br>
 **Dificuldades :** []()<br>
 **Itens :** []()<br>
 
@@ -18,9 +18,9 @@
 **Dificuldades :** []()<br>
 **Itens :** []()<br>
 
-## 4. Livro : Harry Potter 
+## 4. Livro : Senhor dos Anéis
 **Background : ** []()<br>
-**Enemies : ** [gargula, bruxo]()<br>
+**Enemies : ** [ogro, go0blin, orc]()<br>
 **Dificuldades :** []()<br>
 **Itens :** []()<br>
 
@@ -30,9 +30,9 @@
 **Dificuldades :** []()<br>
 **Itens :** []()<br>
 
-## 6. Livro: Rei Arthur 
+## 6. Livro : Harry Potter 
 **Background : ** []()<br>
-**Enemies : ** [planta, cavaleiro]()<br>
+**Enemies : ** [gargula, bruxo]()<br>
 **Dificuldades :** []()<br>
 **Itens :** []()<br>
 
